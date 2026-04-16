@@ -1,0 +1,36 @@
+.agent-chat-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f6f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.agent-header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: linear-gradient(135deg, #0176d3 0%, #00aaff 100%);
+    border-radius: 8px;
+    color: white;
+}
+
+.agent-header h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.agent-header p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.agent-client {
+    min-height: 500px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}

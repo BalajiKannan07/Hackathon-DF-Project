@@ -1,0 +1,17 @@
+<template>
+    <div class="agent-chat-container">
+        <div class="agent-header">
+            <h2>Onco Global Patient Assistant</h2>
+            <p>Get help with appointments, find doctors, and learn about our services</p>
+        </div>
+        
+        <lightning-runtime-agent-client
+            agent-developer-name="OncoGlobal_Patient_Scheduling_Agent"
+            greeting-message="Hello! I'm your Onco Global scheduling assistant. How can I help you today?"
+            show-header={showHeader}
+            show-header-icon={showHeaderIcon}
+            agent-label="Onco Global Assistant"
+            class="agent-client">
+        </lightning-runtime-agent-client>
+    </div>
+</template>
